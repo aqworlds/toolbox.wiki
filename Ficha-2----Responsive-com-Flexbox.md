@@ -1,0 +1,1 @@
+Nesta ficha, efetuamos uma pagina web com os vários tipos de "atributos" da flexbox, como por exemplo o flex-wrapper, flex-direction entre outros, por fim colocamos diferentes cores em cada uma das sections de forma a visualizar as diferenças.
