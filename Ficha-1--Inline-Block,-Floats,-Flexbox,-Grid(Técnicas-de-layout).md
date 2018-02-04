@@ -1,0 +1,1 @@
+Nesta ficha abordamos as varias técnicas de layout que existe, efetuado uma pagina html com cada tipo de layout(inline-bloco, float, flexbox e grid) de forma a conseguirmos visualizar as diferenças entre elas.
