@@ -1,0 +1,1 @@
+Nesta ficha foi nos proposto pelo professor, recriarmos a landing page da universidade, pondo em pratica os nossos conhecimentos sobre a técnica de layout - flexbox.
