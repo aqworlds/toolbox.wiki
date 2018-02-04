@@ -1,0 +1,2 @@
+Nesta ficha efetuamos um site em que os dados são carregados numa pagina .JSON, de forma a conseguirmos efetuar um site dinâmico.
+Para esse efeito utilização a programaçao em AJAX em conjunto com o Jquery
