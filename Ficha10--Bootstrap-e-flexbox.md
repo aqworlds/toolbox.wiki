@@ -1,0 +1,1 @@
+Nesta ficha, com base na anterior(ficha9) utilizamos as varias propriedades do flexbox mas ja utilizando algumas propriedades do bootstrap 4(rows, containers e columns.
