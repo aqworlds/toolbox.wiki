@@ -1,0 +1,1 @@
+Nesta ficha, utilizamos a tecnica de layout GRID para recriarmos o site da universidade, utilizando varias propriedades do mesmo de forma a termos mais conhecimento da mesma "ferramenta" e como devemos utilizar.
