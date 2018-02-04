@@ -1,0 +1,1 @@
+Nesta ficha, criámos o site UMa Cantina utilizando o "flexbox" e o bootstrap. utilizando propriedades do flexbox e  outras do bootstrap como por exemplo, "modal" e o "carousel".
