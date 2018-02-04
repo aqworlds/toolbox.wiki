@@ -1,0 +1,1 @@
+Nesta ficha vimos como é que se comporta o jquery na execução de operações e também efetuamos um formulário com o VueJS
