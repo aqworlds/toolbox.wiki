@@ -1,0 +1,1 @@
+Nesta ficha, com base na anterior(ficha5), recordamos algumas propriedades do flexbox, executando-as de diferentes formas, para que assim consigamos compreender melhor as suas funções e também para ganharmos mais conhecimentos.
