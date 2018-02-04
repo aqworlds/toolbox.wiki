@@ -1,0 +1,1 @@
+Nesta ficha, colocamos em pratica as diferentes propriedades do flexbox utilizando o bootstrap 4.
