@@ -1,0 +1,1 @@
+Nesta ficha abordados a linguagens css, efetuado a estrutura que nos foi dado na ficha atraves das técnicas de layout, float, flexbox, grid, e por fim adicionamos varias cores em css em cada técnica de forma a verificarmos como fica a estrutura
