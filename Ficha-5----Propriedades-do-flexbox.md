@@ -1,0 +1,1 @@
+Nesta ficha, verificamos as diferentes propriedades do flexbox, flex-direction, flex-wrap, align-items, align-content e justify-content,etc. Desta forma conseguirmos obter as competências para sabermos quando é que devemos utilizar cada uma destas propriedades para a criação de um site.
